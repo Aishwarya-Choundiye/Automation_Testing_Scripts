@@ -1,5 +1,7 @@
 package at.automation_tprgms;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.chrome.ChromeDriver;
 
@@ -18,6 +20,8 @@ public class demoqatesting
 		
 		//wait method
 		driver.executeScript("window.scrollBy(0,500)");
+
+		//driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
 		
 		//by using attribute , xpath(//tagname[@attribute='value'])
 		driver.findElement(By.xpath("//input[@type='text']")).sendKeys("Aman");
@@ -46,6 +50,9 @@ public class demoqatesting
 		//.by using text, xpath(//tagname[text()='value'])
         driver.findElement(By.xpath("//button[text()='Submit']")).click();
         
+		//8. by using contains, //tagname[contains(@attribute ='value')]
+		//driver.findElement(By.xpath("//button[contains(@id,'closeLargeModal')]")).click();
+		        
 	}
 
 }

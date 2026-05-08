@@ -32,10 +32,6 @@ public class cssselector
 		//click login button
 		driver.findElement(By.cssSelector("button[type*='submit']")).click();
 			
-		//not working drop down
-		//clicking on logout button
-		//driver.findElement(By.cssSelector("i[class*='oxd-icon bi-caret-down-fill oxd-userdropdown-icon']")).click();	
-		//driver.findElement(By.cssSelector("i.oxd-icon.bi-caret-down-fill.oxd-userdropdown-icon")).click();
 	}
 
 }

@@ -1,5 +1,7 @@
 package at.automation_tprgms;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.chrome.ChromeDriver;
 
@@ -24,6 +26,8 @@ public class xpathlocators
 			
 		// 5. by using child tag name(not possible) =element not interactable
 		//driver.findElement(By.xpath("//button")).click();
+
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
 		
 		//navigate to other website
 		driver.navigate().to("https://demoqa.com/automation-practice-form");
@@ -37,12 +41,11 @@ public class xpathlocators
 		//4. by using index , xpath(//tagname[@attribute='value'][index])=done
 		driver.findElement(By.xpath("//div[@class='form-check form-check-inline'][1]")).click();
 		
+		//driver.findElement(By.xpath("//"))
 		//8. by using contains, //tagname[contains(@attribute ='value')]
-		driver.findElement(By.xpath("")).sendKeys("Aishu");
+		//driver.findElement(By.xpath("//button[contains(@id='submit')]")).click();
 		
 		//9. by using starts with, //tagname[starts-with(@attribute='value')]
-		
+		//driver.findElement(By.xpath())
 	}
-
-	
 }
